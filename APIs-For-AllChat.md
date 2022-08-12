@@ -3,7 +3,7 @@
 ## 常规错误别名
 
 1. ErrorToken = reqtype=tke_err (Token错误)
-2. UserNotFound = reqtype=unf_err (未找到用户错误)
+2. UserNotFound = reqtype=fnf_err (未找到用户错误)
 3. UserFound = reqtype=uf_err (用户存在错误)
 
 ## Register and Login System
@@ -44,22 +44,36 @@
 
 ## Friend System
 
-### FriendAdd
+### FriendAdd API
+> 添加好友
 
 * 主体
 
 {
  "type":"friendAdd",
  "token":Token,
- "user":好友名
+ "user":用户名
 }
 
 * 返回
 
 1. ErrorToken
-2. UserNotFound(好友)
+2. UserNotFound
 3. 成功 reqtype=finish
 
+### FriendAccept API
+> 接受好友请求
 
+* 主体
+{
+ "type":"friendAdd",
+ "token":Token,
+ "user":用户名
+}
+
+* 返回
+1. ErrorToken
+2. UserNotFound(用户)
+3. 错误 没有此人发来的请求 reqtype=fff_err
 
 
