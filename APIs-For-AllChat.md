@@ -65,6 +65,7 @@
 > 接受好友请求
 
 * 主体
+
 {
  "type":"friendAdd",
  "token":Token,
