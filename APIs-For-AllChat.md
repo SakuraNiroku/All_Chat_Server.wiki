@@ -1,5 +1,11 @@
 # AllChat 's APIs Doc
 
+## 常规错误别名
+
+1. ErrorToken = reqtype=tke_err (Token错误)
+2. UserNotFound = reqtype=unf_err (未找到用户错误)
+3. UserFound = reqtype=uf_err (用户存在错误)
+
 ## Register and Login System
 
 ### Register api
@@ -14,7 +20,7 @@
 
 * 返回
 
-1. 错误 用户已存在！ reqtype=uff_err
+1. UserNotFound
 2. 成功 reqtype=finish
 
 
@@ -37,6 +43,22 @@
 ***
 
 ## Friend System
+
+### FriendAdd
+
+* 主体
+
+{
+ "type":"friendAdd",
+ "token":Token,
+ "user":好友名
+}
+
+* 返回
+
+1. ErrorToken
+2. UserNotFound(好友)
+3. 成功 reqtype=finish
 
 
 
