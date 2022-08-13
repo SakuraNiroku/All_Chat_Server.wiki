@@ -1,10 +1,11 @@
 # AllChat 's APIs Doc
 
-## 常规错误别名
+## 常规别名
 
 1. ErrorToken = reqtype=tke_err (Token错误)
 2. UserNotFound = reqtype=fnf_err (未找到用户错误)
 3. UserFound = reqtype=uf_err (用户存在错误)
+4. 成功 = reqtype=finish
 
 ## Register and Login System
 
@@ -12,7 +13,7 @@
 
 * 主体
 
-{
+> {
  "type":"register",
  "user":用户名,
  "password":密码
@@ -28,7 +29,7 @@
 
 * 主体
 
-{
+> {
  "type":"login",
  "user":用户名,
  "password":密码
@@ -49,7 +50,7 @@
 
 * 主体
 
-{
+> {
  "type":"friendAdd",
  "token":Token,
  "user":用户名
@@ -66,7 +67,7 @@
 
 * 主体
 
-{
+> {
  "type":"friendAdd",
  "token":Token,
  "user":用户名
@@ -76,5 +77,76 @@
 1. ErrorToken
 2. UserNotFound(用户)
 3. 错误 没有此人发来的请求 reqtype=fff_err
+4. 成功
 
+### FriendCancel API
+> 拒绝好友请求
 
+* 主体
+
+> {
+ "type":"friendAdd",
+ "token":Token,
+ "user":用户名
+}
+
+* 返回
+1. ErrorToken
+2. UserNotFound(用户)
+3. 错误 没有此人发来的请求 reqtype=fff_err
+4. 成功
+
+### FriendDel
+> 好友删除
+
+* 主体
+
+> {
+ "type":"friendDel",
+ "token":Token,
+ "user":好友
+}
+
+* 返回
+
+1. ErrorToken
+2. UserNotFound(没有此人好友)
+3. 成功
+
+### FriendChat
+> 好友聊天
+
+* 主体
+
+> {
+ "type":"friendChat",
+ "token":Token,
+ "user":好友,
+ "msg":消息
+}
+
+* 返回
+
+1. ErrorToken
+2. UserNotFound(没有此人好友)
+3. 成功
+
+### GetAllFriendMsg
+> 获取聊天消息
+
+* 主体
+
+> {
+ "type":"getAllFriendMsg",
+ "token":Token
+}
+
+* 返回
+1. ErrorToken
+2. 成功
+> {
+ "reqtype":"finish",
+ "msgs":[
+  {"user":好友,"msg":消息}
+ ]
+}
