@@ -153,4 +153,9 @@
 
 ## Datebase tables
 > 数据库的格式 awa
+![image](https://user-images.githubusercontent.com/69703110/184759090-73f391b1-dfae-4893-934d-d0a4f4e84e2d.png)
+![image](https://user-images.githubusercontent.com/69703110/184759115-411f58c3-8ced-4be2-8388-eea098567bf5.png)
+![image](https://user-images.githubusercontent.com/69703110/184759129-5e018b3b-8264-461f-a658-4c59d8ee274d.png)
+![image](https://user-images.githubusercontent.com/69703110/184759152-de682eac-462d-4652-9219-b2a73a967cf4.png)
+.sql文件在[Releases](https://github.com/LiangGuopei/All_Chat_Server/releases)里 awa
 
