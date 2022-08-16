@@ -9,7 +9,7 @@
 
 ## Register and Login System
 
-### Register api
+### Register API
 
 * 主体
 
@@ -25,7 +25,7 @@
 2. 成功 reqtype=finish
 
 
-## Login api
+## Login API
 
 * 主体
 
@@ -96,7 +96,7 @@
 3. 错误 没有此人发来的请求 reqtype=fff_err
 4. 成功
 
-### FriendDel
+### FriendDel API
 > 好友删除
 
 * 主体
@@ -113,7 +113,7 @@
 2. UserNotFound(没有此人好友)
 3. 成功
 
-### FriendChat
+### FriendChat API
 > 好友聊天
 
 * 主体
@@ -131,7 +131,7 @@
 2. UserNotFound(没有此人好友)
 3. 成功
 
-### GetAllFriendMsg
+### GetAllFriendMsg API
 > 获取聊天消息
 
 * 主体
@@ -147,6 +147,10 @@
 > {
  "reqtype":"finish",
  "msgs":[
-  {"user":好友,"msg":消息}
+  {"date":时间戳,"user":好友,"msg":消息}
  ]
 }
+
+## Datebase tables
+> 数据库的格式 awa
+
