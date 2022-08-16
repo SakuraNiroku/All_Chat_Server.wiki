@@ -21,7 +21,7 @@
 
 * 返回
 
-1. UserNotFound
+1. UserFound
 2. 成功 reqtype=finish
 
 
