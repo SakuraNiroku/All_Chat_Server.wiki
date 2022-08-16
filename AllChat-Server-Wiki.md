@@ -113,6 +113,23 @@
 2. UserNotFound(没有此人好友)
 3. 成功
 
+### FriendList API
+> 好友列表
+
+* 主体
+
+> {
+ "type":"friendList",
+ "token":Token
+}
+
+* 返回
+
+1. ErrorToken
+2. 成功
+> {"friends":[{"user":"好友1"}]}
+
+
 ### FriendChat API
 > 好友聊天
 
