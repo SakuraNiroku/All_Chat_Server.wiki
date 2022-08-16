@@ -113,6 +113,22 @@
 2. UserNotFound(没有此人好友)
 3. 成功
 
+### PreFriendList API
+> 好友申请列表
+
+* 主体
+
+> {
+ "type":"preFriendList",
+ "token":Token
+}
+
+* 返回
+
+1. ErrorToken
+2. 成功
+> {"reqtype":"finish","Prefriends":[{"user":"好友1"}]}
+
 ### FriendList API
 > 好友列表
 
@@ -127,7 +143,7 @@
 
 1. ErrorToken
 2. 成功
-> {"friends":[{"user":"好友1"}]}
+> {"reqtype":"finish","friends":[{"user":"好友1"}]}
 
 
 ### FriendChat API
