@@ -3,7 +3,7 @@
 ## 常规别名
 
 1. ErrorToken = reqtype=tke_err (Token错误)
-2. UserNotFound = reqtype=fnf_err (未找到用户错误)
+2. UserNotFound = reqtype=unf_err (未找到用户错误)
 3. UserFound = reqtype=uf_err (用户存在错误)
 4. 成功 = reqtype=finish
 
